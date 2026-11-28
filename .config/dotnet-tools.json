@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "gsharp.gsfmt": {
-      "version": "0.5.728",
+      "version": "0.5.812",
       "commands": [
         "gsfmt"
       ]
